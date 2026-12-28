@@ -1,0 +1,21 @@
+{
+  "name": "hono-nano-pay",
+  "version": "0.1.0",
+  "description": "Nano (XNO) pay-per-request middleware for Hono, checked against your own Nano node",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "src", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": ["hono", "middleware", "nano", "xno", "x402", "payments", "402"],
+  "repository": { "type": "git", "url": "https://github.com/dhyabi2/hono-nano-pay.git" },
+  "peerDependencies": { "hono": ">=4" },
+  "dependencies": { "@noble/hashes": "^1.8.0" },
+  "devDependencies": { "hono": "^4", "typescript": "^5", "vitest": "^3" }
+}
