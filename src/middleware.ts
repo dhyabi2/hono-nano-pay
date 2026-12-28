@@ -1,7 +1,7 @@
 import type { MiddlewareHandler } from "hono";
-import type { ClaimStore } from "./claims.js";
-import { ASSET, BINDING, canonicalAccount, NETWORK, rawFromXno, SCHEME } from "./nano.js";
-import { checkNodeUrl, checkPayment, NodeUnavailable, PaymentRefused, type CheckedPayment, type NodeOptions } from "./verify.js";
+import type { ClaimStore } from "./claims.ts";
+import { ASSET, BINDING, canonicalAccount, NETWORK, rawFromXno, SCHEME } from "./nano.ts";
+import { checkNodeUrl, checkPayment, NodeUnavailable, PaymentRefused, type CheckedPayment, type NodeOptions } from "./verify.ts";
 
 export interface NanoPayOptions {
   /** The nano_ account that receives payments. */

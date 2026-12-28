@@ -22,9 +22,26 @@ app.get("/api/report", (c) => c.json({ paidBy: c.get("nanoPayment").payer }));
 
 ## Install
 
+Node and Bun:
+
 ```
 npm install github:dhyabi2/hono-nano-pay
 ```
+
+Deno: import the source of a tag, and map `hono` and `@noble/hashes` in your `deno.json`:
+
+```json
+{
+  "imports": {
+    "hono": "jsr:@hono/hono@^4",
+    "hono/": "jsr:/@hono/hono@^4/",
+    "@noble/hashes/": "npm:/@noble/hashes@^1.8.0/",
+    "hono-nano-pay": "https://raw.githubusercontent.com/dhyabi2/hono-nano-pay/v0.2.0/src/index.ts"
+  }
+}
+```
+
+Then `import { nanoPay, MemoryClaimStore } from "hono-nano-pay";` works as above. `deno task test` runs the Deno suite in this repository.
 
 ## Paying
 
@@ -63,7 +80,8 @@ The block and order id are then claimed in the `ClaimStore` before your handler 
 ## Tests
 
 ```
-npm test
+npm test          # Node, vitest
+deno task test    # Deno, against the TypeScript source
 ```
 
 The tests cover:

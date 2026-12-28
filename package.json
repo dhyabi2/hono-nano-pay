@@ -1,6 +1,6 @@
 {
   "name": "hono-nano-pay",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Nano (XNO) pay-per-request middleware for Hono, checked against your own Nano node",
   "license": "MIT",
   "type": "module",
@@ -9,7 +9,7 @@
   "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
   "files": ["dist", "src", "README.md", "LICENSE"],
   "scripts": {
-    "build": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.json && node scripts/fix-dts.mjs",
     "test": "vitest run",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },

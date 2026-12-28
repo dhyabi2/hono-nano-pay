@@ -1,4 +1,4 @@
-import { canonicalAccount, commitmentAccount, validOrderId } from "./nano.js";
+import { canonicalAccount, commitmentAccount, validOrderId } from "./nano.ts";
 
 const HASH_RE = /^[0-9A-F]{64}$/;
 const MAX_RESPONSE = 64 * 1024;

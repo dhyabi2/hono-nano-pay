@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import {
   MemoryClaimStore, canonicalAccount, commitment, commitmentAccount, decodeAccount, encodeAccount,
   encodePayment, nanoPay, newOrderId, rawFromXno, type NanoPayVariables,
-} from "../src/index.js";
+} from "../src/index.ts";
 
 const BURN = "nano_1111111111111111111111111111111111111111111111111111hifc8npp";
 const GENESIS = "nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3";
